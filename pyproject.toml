@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outreach-voice"
+version = "0.1.0"
+description = "Make AI-written outreach sound like the sender: learn voice from hand-written mail, enforce shape and banned phrases in code, never reuse a hook."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Leonard Chin" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "faker>=18", "ruff>=0.4"]
+anthropic = ["anthropic>=0.30"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["UP006", "UP007", "UP035", "UP045"]

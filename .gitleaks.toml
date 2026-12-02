@@ -1,0 +1,4 @@
+title = "outreach-voice-and-guardrails gitleaks config"
+
+[extend]
+useDefault = true

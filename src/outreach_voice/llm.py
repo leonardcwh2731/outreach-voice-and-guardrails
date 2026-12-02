@@ -116,9 +116,13 @@ class MockLLM:
             ask = "No pitch, just curious what you are working on next. " + ask
         recent = "We just wrapped a short film series for a hospitality brand."
 
+        lead = anchor.rstrip(".")
+        hook_clause = f"saw this come up: {hook_text.rstrip('.')}" if hook_text else ""
+        joined_ask = f"{hook_clause}, worth a quick call?" if hook_clause else ask
+        joined_ask = joined_ask[:1].upper() + joined_ask[1:]
         paras = {
-            "one_liner": [f"{anchor} {ask}"],
-            "two_liner": [anchor, f"{news} {ask}"],
+            "one_liner": [f"{lead}, worth a quick call to catch up?"],
+            "two_liner": [anchor, joined_ask],
             "standard": [anchor, news, ask],
             "fuller_intro": [anchor, news, recent, ask],
         }.get(slot, [anchor, news, ask])

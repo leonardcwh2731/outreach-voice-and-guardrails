@@ -31,17 +31,17 @@ SLOT_LABELS: Dict[str, str] = {
     FULLER_INTRO: "Fuller intro",
 }
 
-# example values: the production rules were tuned against real sends.
+# production values
 SHAPE_RULES: Dict[str, dict] = {
-    ONE_LINER: {"paras": (1, 1), "sentences": (1, 2), "max_words_per_para": 40},
-    TWO_LINER: {"paras": (2, 2), "sentences": (2, 3), "max_words_per_para": 40},
-    STANDARD: {"paras": (3, 3), "sentences": (3, 5), "max_words_per_para": 55},
-    FULLER_INTRO: {"paras": (4, 4), "sentences": (4, 8), "max_words_per_para": 65},
+    ONE_LINER: {"paras": (1, 1), "sentences": (1, 1), "max_words_per_para": 45},
+    TWO_LINER: {"paras": (2, 2), "sentences": (2, 2), "max_words_per_para": 45},
+    STANDARD: {"paras": (3, 3), "sentences": (3, 5), "max_words_per_para": 60},
+    FULLER_INTRO: {"paras": (4, 4), "sentences": (4, 8), "max_words_per_para": 70},
 }
 
 SLOT_GUIDANCE: Dict[str, str] = {
-    ONE_LINER: "One paragraph, one or two sentences. Anchor plus ask.",
-    TWO_LINER: "Two short paragraphs: the shared history, then the ask.",
+    ONE_LINER: "One paragraph, one sentence. Anchor plus ask.",
+    TWO_LINER: "Two paragraphs, one sentence each: the shared history, then the ask.",
     STANDARD: "Three paragraphs: anchor, what changed, a soft ask.",
     FULLER_INTRO: "Four paragraphs: re-introduce, shared history, recent work, ask.",
 }
@@ -123,7 +123,8 @@ def check_shape(draft: str, slot: str, max_total_words: int = 0) -> List[str]:
     slo, shi = rule["sentences"]
     sentences = sum(count_sentences(p) for p in paras)
     if not slo <= sentences <= shi:
-        problems.append(f"{sentences} sentence(s), slot wants {slo}-{shi}")
+        want = str(slo) if slo == shi else f"{slo}-{shi}"
+        problems.append(f"{sentences} sentence(s), slot wants {want}")
     cap = rule["max_words_per_para"]
     for i, para in enumerate(paras, start=1):
         words = len(para.split())

@@ -19,9 +19,8 @@ from collections import Counter
 from dataclasses import dataclass, field
 from typing import Dict, Iterable, List, Sequence
 
-# example values: tuned on real mailboxes in production; these are reasonable defaults.
-MIN_REPEATS = 3
-OPENING_WORDS = 8
+MIN_REPEATS = 3  # production value
+OPENING_WORDS = 8  # example value: the fingerprint window length chosen for this repo
 
 _GREETING = re.compile(
     r"^\s*(hi|hey|hello|dear|good (morning|afternoon))\b[^\n.!?,:-]{0,40}[,!:\-]?\s*",

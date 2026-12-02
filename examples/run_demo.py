@@ -21,7 +21,6 @@ from outreach_voice.shape import (  # noqa: E402
     FULLER_INTRO,
     SLOT_LABELS,
     STANDARD,
-    TWO_LINER,
     assign_slots,  # noqa: E402
 )
 from outreach_voice.signals import SignalBurnLedger  # noqa: E402
@@ -109,9 +108,11 @@ def main() -> None:
           f"from the prompt, new hook = {used}")
 
     rule("6. Per-sender allowed slots")
-    allowed = (TWO_LINER, STANDARD, FULLER_INTRO)
-    print("default rotation:     " + ", ".join(SLOT_LABELS[s] for s in assign_slots(6, 0)))
-    print("no one-liners sender: "
+    # Fictional archetype: an agency-side production client who always lengthens short drafts.
+    allowed = (STANDARD, FULLER_INTRO)
+    print("default rotation:          "
+          + ", ".join(SLOT_LABELS[s] for s in assign_slots(6, 0)))
+    print("agency-side production client (standard + fuller only): "
           + ", ".join(SLOT_LABELS[s] for s in assign_slots(6, 0, allowed)))
     print(f"\nmock LLM calls: {llm.calls}   (demo output, synthetic data)")
 

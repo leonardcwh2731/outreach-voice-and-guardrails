@@ -2,19 +2,19 @@
 
 ```mermaid
 flowchart TD
-    A[Sender's sent mail] --> B[templates.split_templates<br/>normalise, drop greeting,<br/>opening repeated 3+ times = mail-merge]
+    A[Sender's sent mail<br/>Gmail API] --> B[templates.split_templates<br/>normalise, drop greeting,<br/>opening repeated 3+ times = mail-merge]
     B -->|mail-merges| X[ignored for voice]
     B -->|hand-written notes| C[voice.measure_voice<br/>greeting, sign-off, median / p90 words]
-    C --> D[LLM: tone + rules<br/>parsed by llm_json.extract_json_dict]
+    C --> D[Claude Sonnet: tone + rules<br/>parsed by llm_json.extract_json_dict]
     D --> V[VoiceProfile]
 
-    S[Contact signals] --> L{SignalBurnLedger<br/>burned for this contact?}
+    S[Contact signals] --> L{Burn ledger, Supabase Postgres<br/>burned for this contact?}
     L -->|burned| W[withheld: never reaches the prompt]
     L -->|usable| P
 
     R[shape.assign_slots<br/>rotation + allowed slots] --> P[Prompt]
     V --> P
-    P --> G[LLM draft]
+    P --> G[Claude Sonnet draft<br/>Anthropic API]
     G --> J[llm_json: last complete object]
     J --> K[guardrails.apply_guardrails<br/>em-dash, no-sell, meaning-to]
     K --> Q{shape.check_shape<br/>paragraphs, sentences,<br/>words per paragraph, total ceiling}
@@ -22,7 +22,7 @@ flowchart TD
     Q -->|miss, first attempt| P
     Q -->|miss after retry| F[Kept, flagged for review]
     O --> T[Real send confirmed]
-    T --> U[ledger.record_send: burn the hook]
+    T --> U[ledger.record_send: burn the hook<br/>Supabase Postgres]
 ```
 
 ## Data flow
@@ -52,6 +52,7 @@ flowchart TD
 
 | Concern | Interface | Shipped adapters |
 |---|---|---|
-| LLM | `llm.LLMClient` (`complete(prompt, system)`) | `MockLLM` (default), `AnthropicLLM` (if `ANTHROPIC_API_KEY` is set) |
-| Burn ledger | `signals.SignalBurnLedger` | SQLite, in-memory by default |
+| LLM | `llm.LLMClient` (`complete(prompt, system)`) | `MockLLM` (default); `adapters/anthropic_claude.ClaudeSonnetLLM` (Anthropic Messages API, if `ANTHROPIC_API_KEY` is set) |
+| Sent mail | `sent_messages(limit)` | `adapters/fixtures.FixtureSentMail` (default); `adapters/gmail.GmailSentMail` (Gmail API, read-only, `GMAIL_ACCESS_TOKEN`) |
+| Burn ledger | `signals.BurnLedger` | `signals.SignalBurnLedger` (SQLite, default); `adapters/supabase_ledger.SupabaseBurnLedger` (Supabase Postgres via PostgREST, production) |
 | Email transport | not included | the caller calls `send()` after its own delivery succeeds |

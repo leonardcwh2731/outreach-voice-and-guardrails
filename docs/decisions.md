@@ -2,7 +2,7 @@
 
 ## 1. Detect templates by repetition, not by keywords
 **Choice:** an opening (greeting removed, first eight normalised words) seen three or more
-times is a mail-merge.
+times is a mail-merge. Three is the production threshold; eight words is this repo's example window.
 **Why:** a keyword list of known campaign phrases misses typo variants and every new
 campaign. Repetition is the definition of a template, so it needs no upkeep.
 **Trade-off:** a sender with a habitual personal opener ("Been a minute since ...") can be
@@ -27,7 +27,8 @@ nothing but the banned phrase is dropped, and a draft that is only the phrase is
 unchanged and flagged rather than emptied.
 
 ## 4. Shape is checked in code with one retry
-**Choice:** four length slots with paragraph, sentence and per-paragraph caps, plus an optional
+**Choice:** four length slots with paragraph, sentence and per-paragraph caps (the
+production values: 1/2/3/4 paragraphs, 1/2/3-5/4-8 sentences, 45/45/60/70 words per paragraph), plus an optional
 total word ceiling and per-sender allowed slots. One retry, then keep and flag.
 **Why:** "keep it short" produces one length for everyone. Per-paragraph caps alone let three
 legal paragraphs add up to twice what the sender writes, hence the total ceiling.

@@ -27,13 +27,13 @@ email twice.
 
 ```mermaid
 flowchart LR
-    A[Sent mail] --> B[Template split<br/>opening repeated 3+ = merge]
-    B -->|hand-written| C[Voice profile<br/>measured + LLM tone]
-    S[Signals] --> L{Burn ledger}
+    A[Sent mail<br/>Gmail API] --> B[Template split<br/>opening repeated 3+ = merge]
+    B -->|hand-written| C[Voice profile<br/>measured + Claude Sonnet tone]
+    S[Signals] --> L{Burn ledger<br/>Supabase Postgres}
     L -->|unused only| P[Prompt]
     C --> P
     R[Length slot] --> P
-    P --> G[LLM] --> J[Parse JSON<br/>last object wins]
+    P --> G[Claude Sonnet<br/>Anthropic API] --> J[Parse JSON<br/>last object wins]
     J --> K[Guardrail strippers]
     K --> Q{Shape check}
     Q -->|miss| P
@@ -41,11 +41,13 @@ flowchart LR
     O -->|real send| L
 ```
 
-1. **Template split.** Normalise each body, drop the greeting, take the first eight words. An
+1. **Template split.** Sent-mail samples come from the Gmail API (read-only). Normalise each body, drop the greeting, take the first eight words. An
    opening seen 3+ times is a mail-merge and is left out of voice learning.
-2. **Voice profile.** Code measures the hand-written notes. The LLM reply is parsed with a
+2. **Voice profile.** Code measures the hand-written notes; Claude Sonnet names the tone and
+   writes a few rules. The reply is parsed with a
    decode-based extractor that takes the last complete JSON object.
-3. **Draft.** Each contact gets a length slot and only its unburned signals as possible hooks.
+3. **Draft.** Claude Sonnet drafts each email. Each contact gets a length slot and only its
+   unburned signals (from the Supabase Postgres ledger) as possible hooks.
 4. **Guardrails.** Strippers delete or unwrap banned phrases. They never paraphrase, are
    idempotent, and never return an empty draft.
 5. **Shape check.** Paragraphs, sentences, words per paragraph and a total ceiling. One retry
@@ -71,9 +73,11 @@ More detail: [docs/architecture.md](docs/architecture.md).
 pip install -e . && python examples/run_demo.py
 ```
 
-No API keys needed: the demo uses a mock LLM on synthetic data in `data/sample/`
-(regenerate with `python scripts/make_sample_data.py`). Set `ANTHROPIC_API_KEY` to use the
-real adapter in `outreach_voice.llm`.
+No API keys needed: mocks stand in for Claude Sonnet, the Gmail API and Supabase, running on
+synthetic data in `data/sample/` (regenerate with `python scripts/make_sample_data.py`). The
+real adapters live in `src/outreach_voice/adapters/` (`anthropic_claude.py`, `gmail.py`,
+`supabase_ledger.py`) and read keys from the env vars in `.env.example`. Tests never touch the
+network.
 
 ```text
 
@@ -144,8 +148,8 @@ burned after sending 4 emails: 4
 re-draft for Matthew Baker: 1 signal withheld from the prompt, new hook = company_news
 
 == 6. Per-sender allowed slots ===============================================
-default rotation:     One-liner, Two-liner, Standard, Fuller intro, One-liner, Two-liner
-no one-liners sender: Two-liner, Standard, Fuller intro, Two-liner, Standard, Fuller intro
+default rotation:          One-liner, Two-liner, Standard, Fuller intro, One-liner, Two-liner
+agency-side production client (standard + fuller only): Standard, Fuller intro, Standard, Fuller intro, Standard, Fuller intro
 
 mock LLM calls: 10   (demo output, synthetic data)
 ```
@@ -174,5 +178,8 @@ Run the tests with `pytest -q`.
 
 ## Stack
 
-Python 3.9+, SQLite, pytest, ruff, Faker (sample data), Anthropic Claude (optional adapter;
-mock by default).
+- **Python 3.9+**, standard library HTTP for all adapters
+- **Anthropic API, Claude Sonnet**: drafting and voice profiling
+- **Gmail API** (read-only OAuth scope): sender's sent-mail samples
+- **Supabase Postgres** (PostgREST): signal-burn ledger in production; **SQLite** in this repo
+- pytest, ruff, Faker (synthetic sample data), GitHub Actions

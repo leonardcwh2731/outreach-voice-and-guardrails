@@ -1,0 +1,484 @@
+{
+  "sender": {
+    "id": "sender-001",
+    "first_name": "Alex",
+    "email": "alex@example.com"
+  },
+  "sends": [
+    {
+      "to": "kathy.berry@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Kathy,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "david@example.com",
+      "subject": "David, quick hello",
+      "body": "Hey David -\n\nRewatched the Copperleaf Skincare brand anthem last night and it holds up. We have been doing a lot more short-form work since then.\n\nWould love to hear what is on your plate this year. Cheers, Alex"
+    },
+    {
+      "to": "lori.shields@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Lori,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "henry@example.com",
+      "subject": "Henry, quick hello",
+      "body": "Hey Henry -\r\n\r\nJuniper Mobility and our 2022 social cutdowns came up in a meeting today. Up for a quick coffee in the next few weeks? Talk soon! - Alex"
+    },
+    {
+      "to": "dale.walters@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Dale,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "susan.hernandez@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Susan,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "craig.cox@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Craig,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "erin@example.com",
+      "subject": "Erin, quick hello",
+      "body": "Hi Erin!\n\nCopperleaf Skincare and our 2023 packaging reveal came up in a meeting today. We have been doing a lot more short-form work since then.\n\nAny chance you are around for a call next week? - Alex"
+    },
+    {
+      "to": "alicia.golden@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Alicia,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "heather.wheeler@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Heather,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "nathan@example.com",
+      "subject": "Nathan, quick hello",
+      "body": "Hi Nathan!\n\nThe retail pop-up shoot for Lumen Pet Co back in 2021 still comes up in our reviews. We have been doing a lot more short-form work since then.\n\nWant to grab lunch when you are next in town? - Alex"
+    },
+    {
+      "to": "jessica.roberts@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Jessica,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "barbara@example.com",
+      "subject": "Barbara, quick hello",
+      "body": "Hi Barbara!\n\nThe founder interview series for Fieldnote Audio back in 2019 still comes up in our reviews. The team has grown a bit and we finally have a proper edit suite.\n\nWant to grab lunch when you are next in town? Talk soon! - Alex"
+    },
+    {
+      "to": "michele@example.com",
+      "subject": "Michele, quick hello",
+      "body": "Hi Michele!\n\nCongrats on the Orchard Health move, big step after the retail pop-up shoot. Want to grab lunch when you are next in town? Cheers, Alex"
+    },
+    {
+      "to": "steven.webb@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Steven,\n\nI hope this note find you well. I want to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "lynn.mitchell@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Lynn,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "gregory.hall@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Gregory,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "tina.wilson@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Tina,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "amy@example.com",
+      "subject": "Amy, quick hello",
+      "body": "Amy!\n\nBeen a minute since the Brightwell Bikes holiday spot in 2021. I kept the outtakes, they are still some of my favourite frames.\n\nWant to grab lunch when you are next in town? Talk soon! - Alex"
+    },
+    {
+      "to": "gary.wilson@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Gary,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "bethany.bryant@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Bethany,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "john.andrews@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello John,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "thomas.beck@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Thomas,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "brian.tate@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Brian,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "brian@example.com",
+      "subject": "Brian, quick hello",
+      "body": "Hi Brian!\n\nYour 2021 product launch film at Saltline Swim is still the fastest turnaround we have done. I kept the outtakes, they are still some of my favourite frames.\n\nAny chance you are around for a call next week? Talk soon! - Alex"
+    },
+    {
+      "to": "drew@example.com",
+      "subject": "Drew, quick hello",
+      "body": "Hi Drew!\n\nYour 2019 packaging reveal at Copperleaf Skincare is still the fastest turnaround we have done. Any chance you are around for a call next week? Cheers, Alex"
+    },
+    {
+      "to": "stephanie.vaughn@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Stephanie,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "danielle@example.com",
+      "subject": "Danielle, quick hello",
+      "body": "Hey Danielle -\n\nThe holiday spot for Brightwell Bikes back in 2019 still comes up in our reviews. Curious what you are building now. Talk soon! - Alex"
+    },
+    {
+      "to": "theresa@example.com",
+      "subject": "Theresa, quick hello",
+      "body": "Hey Theresa -\n\nRewatched the Juniper Mobility packaging reveal last night and it holds up. The team has grown a bit and we finally have a proper edit suite.\n\nWould love to hear what is on your plate this year. Cheers, Alex"
+    },
+    {
+      "to": "ryan@example.com",
+      "subject": "Ryan, quick hello",
+      "body": "Ryan!\n\nRan into a Brightwell Bikes alum who still talks about the packaging reveal. Any chance you are around for a call next week? - Alex"
+    },
+    {
+      "to": "robert.sherman@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Robert,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "roger@example.com",
+      "subject": "Roger, quick hello",
+      "body": "Hi Roger!\n\nJuniper Mobility and our 2022 founder interview series came up in a meeting today. Up for a quick coffee in the next few weeks? Cheers, Alex"
+    },
+    {
+      "to": "christina.hernandez@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Christina,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "charles@example.com",
+      "subject": "Charles, quick hello",
+      "body": "Hi Charles!\n\nThe founder interview series for Harbor & Pine back in 2022 still comes up in our reviews. We have been doing a lot more short-form work since then.\n\nWant to grab lunch when you are next in town? Talk soon! - Alex"
+    },
+    {
+      "to": "michael.martinez@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Michael,\n\nI hope this note find you well. I want to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "philip.ross@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Philip,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "edwin.burns@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Edwin,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "jeffrey@example.com",
+      "subject": "Jeffrey, quick hello",
+      "body": "Jeffrey!\n\nCongrats on the Saltline Swim move, big step after the brand anthem. Up for a quick coffee in the next few weeks? Talk soon! - Alex"
+    },
+    {
+      "to": "brianna.baker@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Brianna,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "melinda.kaiser@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Melinda,\n\nI hope this note find you well. I want to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "matthew.williams@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Matthew,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "brenda@example.com",
+      "subject": "Brenda, quick hello",
+      "body": "Hey Brenda -\n\nRan into a Acme Studio alum who still talks about the product launch film. Any chance you are around for a call next week? Talk soon! - Alex"
+    },
+    {
+      "to": "paul.barnett@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Paul,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "kyle@example.com",
+      "subject": "Kyle, quick hello",
+      "body": "Hi Kyle!\n\nYour 2023 packaging reveal at Saltline Swim is still the fastest turnaround we have done. Curious what you are building now. Talk soon! - Alex"
+    },
+    {
+      "to": "michael.henson@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Michael,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "brandon@example.com",
+      "subject": "Brandon, quick hello",
+      "body": "Brandon!\r\n\r\nRan into a Brightwell Bikes alum who still talks about the packaging reveal. Up for a quick coffee in the next few weeks? Talk soon! - Alex"
+    },
+    {
+      "to": "mario@example.com",
+      "subject": "Mario, quick hello",
+      "body": "Hi Mario!\r\n\r\nThat founder interview series note from Tallgrass Foods is still pinned on my desk. Want to grab lunch when you are next in town? Talk soon! - Alex"
+    },
+    {
+      "to": "bryan.jones@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Bryan,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "peter.savage@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Peter,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "adam.barnes@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Adam,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "andrew.murray@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Andrew,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "jason.martin@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Jason,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "lee@example.com",
+      "subject": "Lee, quick hello",
+      "body": "Hey Lee -\n\nLoved the new Tallgrass Foods site, a long way from our 2022 product launch film. The team has grown a bit and we finally have a proper edit suite.\n\nWould love to hear what is on your plate this year. Talk soon! - Alex"
+    },
+    {
+      "to": "christopher.garcia@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Christopher,\n\nI hope this note find you well. I want to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "mike.knight@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Mike,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "jesus.washington@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Jesus,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "erica.brown@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Erica,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "shawn@example.com",
+      "subject": "Shawn, quick hello",
+      "body": "Hi Shawn!\n\nJuniper Mobility and our 2020 social cutdowns came up in a meeting today. Up for a quick coffee in the next few weeks? - Alex"
+    },
+    {
+      "to": "edward@example.com",
+      "subject": "Edward, quick hello",
+      "body": "Hi Edward!\n\nCongrats on the Northwind Outfitters move, big step after the spring campaign. I kept the outtakes, they are still some of my favourite frames.\n\nCurious what you are building now. - Alex"
+    },
+    {
+      "to": "stacie@example.com",
+      "subject": "Stacie, quick hello",
+      "body": "Hi Stacie!\n\nYour 2022 product launch film at Lumen Pet Co is still the fastest turnaround we have done. Would love to hear what is on your plate this year. Talk soon! - Alex"
+    },
+    {
+      "to": "amanda@example.com",
+      "subject": "Amanda, quick hello",
+      "body": "Hi Amanda!\n\nCopperleaf Skincare and our 2019 spring campaign came up in a meeting today. Want to grab lunch when you are next in town? - Alex"
+    },
+    {
+      "to": "deborah.kaiser@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Deborah,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "lisa@example.com",
+      "subject": "Lisa, quick hello",
+      "body": "Hi Lisa!\n\nBrightwell Bikes and our 2020 social cutdowns came up in a meeting today. Up for a quick coffee in the next few weeks? Cheers, Alex"
+    },
+    {
+      "to": "zachary.williamson@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Zachary,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "william@example.com",
+      "subject": "William, quick hello",
+      "body": "Hi William!\r\n\r\nAcme Studio and our 2021 social cutdowns came up in a meeting today. We have been doing a lot more short-form work since then.\r\n\r\nCurious what you are building now. Talk soon! - Alex"
+    },
+    {
+      "to": "jamie@example.com",
+      "subject": "Jamie, quick hello",
+      "body": "Hi Jamie!\r\n\r\nLumen Pet Co and our 2020 holiday spot came up in a meeting today. The team has grown a bit and we finally have a proper edit suite.\r\n\r\nWould love to hear what is on your plate this year. Talk soon! - Alex"
+    },
+    {
+      "to": "christopher@example.com",
+      "subject": "Christopher, quick hello",
+      "body": "Hi Christopher!\n\nRewatched the Lumen Pet Co holiday spot last night and it holds up. We have been doing a lot more short-form work since then.\n\nUp for a quick coffee in the next few weeks? - Alex"
+    },
+    {
+      "to": "kevin@example.com",
+      "subject": "Kevin, quick hello",
+      "body": "Hi Kevin!\n\nThat social cutdowns note from Lumen Pet Co is still pinned on my desk. The team has grown a bit and we finally have a proper edit suite.\n\nWould love to hear what is on your plate this year. - Alex"
+    },
+    {
+      "to": "david.wright@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello David,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "aaron.hernandez@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Aaron,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "joshua.perry@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Joshua,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "randy@example.com",
+      "subject": "Randy, quick hello",
+      "body": "Hi Randy!\n\nPulled the Acme Studio social cutdowns files today for a new pitch. The team has grown a bit and we finally have a proper edit suite.\n\nWant to grab lunch when you are next in town? Talk soon! - Alex"
+    },
+    {
+      "to": "nancy.edwards@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Nancy,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "nancy.yates@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Nancy,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "mary.duffy@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Mary,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "courtney@example.com",
+      "subject": "Courtney, quick hello",
+      "body": "Hi Courtney!\n\nRewatched the Tallgrass Foods social cutdowns last night and it holds up. Would love to hear what is on your plate this year. Talk soon! - Alex"
+    },
+    {
+      "to": "anthony.sawyer@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Anthony,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "keith@example.com",
+      "subject": "Keith, quick hello",
+      "body": "Hi Keith!\n\nYour 2020 brand anthem at Orchard Health is still the fastest turnaround we have done. Up for a quick coffee in the next few weeks? Talk soon! - Alex"
+    },
+    {
+      "to": "michael@example.com",
+      "subject": "Michael, quick hello",
+      "body": "Hi Michael!\n\nCongrats on the Copperleaf Skincare move, big step after the social cutdowns. I kept the outtakes, they are still some of my favourite frames.\n\nAny chance you are around for a call next week? Talk soon! - Alex"
+    },
+    {
+      "to": "brian@example.com",
+      "subject": "Brian, quick hello",
+      "body": "Hi Brian!\n\nBeen a minute since the Juniper Mobility founder interview series in 2023. Want to grab lunch when you are next in town? - Alex"
+    },
+    {
+      "to": "bryan@example.com",
+      "subject": "Bryan, quick hello",
+      "body": "Hey Bryan -\n\nCongrats on the Fieldnote Audio move, big step after the founder interview series. Curious what you are building now. Talk soon! - Alex"
+    },
+    {
+      "to": "chad@example.com",
+      "subject": "Chad, quick hello",
+      "body": "Hi Chad!\n\nRan into a Orchard Health alum who still talks about the social cutdowns. Curious what you are building now. Talk soon! - Alex"
+    },
+    {
+      "to": "margaret@example.com",
+      "subject": "Margaret, quick hello",
+      "body": "Hi Margaret!\n\nLoved the new Orchard Health site, a long way from our 2022 brand anthem. We have been doing a lot more short-form work since then.\n\nUp for a quick coffee in the next few weeks? Talk soon! - Alex"
+    },
+    {
+      "to": "bonnie@example.com",
+      "subject": "Bonnie, quick hello",
+      "body": "Hey Bonnie -\n\nBeen a minute since the Orchard Health packaging reveal in 2020. I kept the outtakes, they are still some of my favourite frames.\n\nAny chance you are around for a call next week? Talk soon! - Alex"
+    },
+    {
+      "to": "david@example.com",
+      "subject": "David, quick hello",
+      "body": "Hi David!\r\n\r\nYour 2023 holiday spot at Juniper Mobility is still the fastest turnaround we have done. We have been doing a lot more short-form work since then.\r\n\r\nAny chance you are around for a call next week? - Alex"
+    },
+    {
+      "to": "benjamin@example.com",
+      "subject": "Benjamin, quick hello",
+      "body": "Hi Benjamin!\n\nCongrats on the Copperleaf Skincare move, big step after the brand anthem. I kept the outtakes, they are still some of my favourite frames.\n\nWant to grab lunch when you are next in town? Talk soon! - Alex"
+    },
+    {
+      "to": "christopher.cole@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Christopher,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "ronald@example.com",
+      "subject": "Ronald, quick hello",
+      "body": "Hey Ronald -\n\nCongrats on the Brightwell Bikes move, big step after the spring campaign. Want to grab lunch when you are next in town? Talk soon! - Alex"
+    },
+    {
+      "to": "rachel.deleon@example.com",
+      "subject": "Still here, still making films",
+      "body": "Hello Rachel,\n\nA quick update from our team as the year winds down. We have spent the last few months producing campaigns for brands in food, travel and wellness, and we have a few open production slots in the new year. We work with marketing leaders who need a nimble partner that can move quickly without cutting corners. If that sounds useful, reply here and I will send over a few recent case studies along with some ideas tailored to your brand.\n\nBest,\nAlex"
+    },
+    {
+      "to": "andrea.ware@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Andrea,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "laura.hale@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Laura,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "benjamin.barnett@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Benjamin,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    },
+    {
+      "to": "debra@example.com",
+      "subject": "Debra, quick hello",
+      "body": "Debra!\n\nThe product launch film for Lumen Pet Co back in 2023 still comes up in our reviews. Want to grab lunch when you are next in town? Talk soon! - Alex"
+    },
+    {
+      "to": "johnny.reed@example.com",
+      "subject": "Studio + your brand",
+      "body": "Hello Johnny,\n\nOur studio has been thinking about ways your brand could show up on video this year, from short social series to a flagship launch film. We have helped several consumer brands build a steady rhythm of content without growing their internal team. I would be glad to put together a few concepts for you at no cost so you can see how we think. Let me know a good time to connect.\n\nBest,\nAlex"
+    },
+    {
+      "to": "bruce.miles@example.com",
+      "subject": "Spring reel from our studio",
+      "body": "Hello Bruce,\n\nI hope this note finds you well. I wanted to share our new spring reel with you, which brings together a year of work across product launches, brand films and social content for consumer brands. Our studio partners with in-house creative teams to take ideas from a rough brief to finished film, and we handle casting, production and post under one roof. If you have anything coming up this season where video could help, I would welcome the chance to walk you through the reel and talk about how we might support your team.\n\nBest,\nAlex"
+    }
+  ]
+}

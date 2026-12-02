@@ -1,0 +1,78 @@
+[
+  {
+    "id": "contact-001",
+    "first_name": "Matthew",
+    "name": "Matthew Baker",
+    "email": "matthew.baker@example.com",
+    "shared_history": "the product launch film in 2022",
+    "signals": [
+      {
+        "type": "job_change",
+        "date": "2026-11-11",
+        "summary": "Joined Lumen Pet Co as Head of Brand"
+      },
+      {
+        "type": "company_news",
+        "date": "2026-10-21",
+        "summary": "Lumen Pet Co opened its first flagship store"
+      }
+    ]
+  },
+  {
+    "id": "contact-002",
+    "first_name": "Maria",
+    "name": "Maria Martin",
+    "email": "maria.martin@example.com",
+    "shared_history": "the founder interview series",
+    "signals": [
+      {
+        "type": "company_news",
+        "date": "2026-11-12",
+        "summary": "Bluehollow Coffee announced a national retail rollout"
+      },
+      {
+        "type": "linkedin_post",
+        "date": "2026-10-22",
+        "summary": "Posted about rebuilding their content team"
+      }
+    ]
+  },
+  {
+    "id": "contact-003",
+    "first_name": "Andrew",
+    "name": "Andrew Tapia",
+    "email": "andrew.tapia@example.com",
+    "shared_history": "the spring campaign shoot in 2023",
+    "signals": [
+      {
+        "type": "hiring",
+        "date": "2026-11-13",
+        "summary": "Tallgrass Foods is hiring a Video Producer"
+      },
+      {
+        "type": "linkedin_post",
+        "date": "2026-10-23",
+        "summary": "Shared a recap of the spring campaign results"
+      }
+    ]
+  },
+  {
+    "id": "contact-004",
+    "first_name": "Allison",
+    "name": "Allison Thomas",
+    "email": "allison.thomas@example.com",
+    "shared_history": "the retail pop-up shoot",
+    "signals": [
+      {
+        "type": "linkedin_post",
+        "date": "2026-11-14",
+        "summary": "Wrote about moving more budget into short-form video"
+      },
+      {
+        "type": "job_change",
+        "date": "2026-10-24",
+        "summary": "Promoted to VP Marketing at Saltline Swim"
+      }
+    ]
+  }
+]

@@ -68,8 +68,8 @@ More detail: [docs/architecture.md](docs/architecture.md).
   run it: it hands Claude Sonnet the sender's newest real sends (the ones the outreach ledger
   just logged, else mail the sender copied to the shared inbox, else their own sent mail from
   the last 365 days), and Claude writes the rules, including the length rule. A new sender's
-  first voice is seeded from their own sent mail with bulk, internal-only and short mail removed
-  (25-word floor, production value). This repo automates the split with the repeat test.
+  first voice is seeded from their own sent mail with bulk, internal-only and very short mail
+  removed. This repo automates the split with the repeat test.
 - **Voice numbers.** Here code measures greeting, sign-off and length percentiles. In
   production Claude reads them from the samples, and the total word ceiling is set per sender
   from their own sent notes.
@@ -204,6 +204,6 @@ Run the tests with `pytest -q`.
 
 - **Python 3.9+**, standard library HTTP for all adapters
 - **Anthropic API, Claude Sonnet**: drafting and voice profiling
-- **Gmail API** (read-only OAuth scope): sender's sent-mail samples
+- **Gmail API** (Google OAuth, verified for restricted scopes; read-only Gmail): sender's sent-mail samples
 - **Supabase Postgres** (PostgREST): signal-burn ledger in production; **SQLite** in this repo
 - pytest, ruff, Faker (synthetic sample data), GitHub Actions

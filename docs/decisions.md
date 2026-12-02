@@ -2,7 +2,8 @@
 
 ## 1. Detect templates by repetition, not by keywords
 **Choice:** an opening (greeting removed, first eight normalised words) seen three or more
-times is a mail-merge. Three is the production threshold; eight words is this repo's example window.
+times is a mail-merge. Three is the threshold from the production analysis; eight words is this
+repo's example window.
 **Why:** a keyword list of known campaign phrases misses typo variants and every new
 campaign. Repetition is the definition of a template, so it needs no upkeep.
 **Trade-off:** a sender with a habitual personal opener ("Been a minute since ...") can be
@@ -22,7 +23,8 @@ the model reading the samples.
 **Why:** a prompt-only ban drifts. In production about 150 of ~3,900 generated drafts carried
 a "no pitch" style disclaimer against 17 of ~1,050 real sends. The prompt reduces how often
 the phrase appears; the stripper makes the rule hold.
-**Trade-off:** strippers can only delete or unwrap. They never rewrite, so a sentence that is
+**Trade-off:** phrase strippers can only delete or unwrap (dashes become commas). They never
+rewrite, so a sentence that is
 nothing but the banned phrase is dropped, and a draft that is only the phrase is returned
 unchanged and flagged rather than emptied.
 

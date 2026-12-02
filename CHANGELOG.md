@@ -11,14 +11,14 @@ in." becomes "Just checking in."). The prompt rule stays.
 ## 2026-08-17: Robust JSON extraction from model replies
 A model answered, wrote a paragraph reconsidering, then answered again. A greedy
 `\{.*\}` regex spanned both answers, `json.loads` failed, and one contact's data was silently
-dropped with no error anywhere. Replaced every parser with a decode-based scan where the last
-complete object wins.
+dropped with no error anywhere. Every module that used that regex now calls one decode-based
+scan where the last complete object wins.
 
 ## 2026-08-14: Learn voice from hand-written sends only
 One sender's hand-written notes had a median of 49 words; including mail-merges pushed the
 measured median to 114. The learned rules had copied the campaign greeting, the own-line
-sign-off and the campaign length. Added repetition-based template detection before voice
-learning.
+sign-off and the campaign length. That sender's rules were rebuilt from the hand-written subset
+(a template is an opening repeated 3+ times). This repo automates that split.
 
 ## 2026-08-14: Total word ceiling and per-sender allowed slots
 Per-paragraph caps let three legal paragraphs add up to far more than the sender writes, so a
@@ -30,6 +30,10 @@ The prompt already asked the model not to reuse earlier angles, and it still reu
 Signals are now burned on send and withheld from the prompt, so the same hook cannot open two
 emails to the same person.
 
+## 2026-08-11: Length label measured from the draft
+The label shown next to a draft is measured from its text, not taken from the slot it was
+asked for.
+
 ## 2026-08-04: Length slots instead of "keep it short"
 Drafts had converged on one length. Introduced four length slots with a shape check and one
-retry, and the label shown next to a draft is now measured from its text.
+retry.

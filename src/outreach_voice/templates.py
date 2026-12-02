@@ -19,7 +19,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from typing import Dict, Iterable, List, Sequence
 
-MIN_REPEATS = 3  # production value
+MIN_REPEATS = 3  # threshold from the production analysis
 OPENING_WORDS = 8  # example value: the fingerprint window length chosen for this repo
 
 _GREETING = re.compile(

@@ -52,14 +52,32 @@ flowchart LR
 3. **Write the instructions.** Each contact gets a length and only the signals never used on
    them before (tracked in Supabase) as possible hooks.
 4. **Draft the email.** Claude writes each email from those instructions.
-5. **Remove banned phrases.** Banned phrases are deleted or unwrapped. Nothing is reworded,
-   running it twice changes nothing, and a draft is never left empty.
+5. **Remove banned phrases.** Banned phrases are deleted or unwrapped and dashes become commas.
+   Nothing else is reworded, running it twice changes nothing, and a draft is never left empty.
 6. **Right length and shape?** Paragraphs, sentences, words per paragraph and a total word
    ceiling are checked. One retry with the problems listed; a second miss is kept and flagged.
 7. **Mark the signal used.** Only a confirmed send marks the hook as used. Previews mark
    nothing.
 
 More detail: [docs/architecture.md](docs/architecture.md).
+
+## Where this repo simplifies production
+
+- **Mail-merge split.** In production the 3+ repeat test was a measured analysis, used to
+  rebuild a sender's voice rules from their hand-written notes. The nightly voice step does not
+  run it: it hands Claude Sonnet the sender's newest real sends (the ones the outreach ledger
+  just logged, else mail the sender copied to the shared inbox, else their own sent mail from
+  the last 365 days), and Claude writes the rules, including the length rule. A new sender's
+  first voice is seeded from their own sent mail with bulk, internal-only and short mail removed
+  (25-word floor, production value). This repo automates the split with the repeat test.
+- **Voice numbers.** Here code measures greeting, sign-off and length percentiles. In
+  production Claude reads them from the samples, and the total word ceiling is set per sender
+  from their own sent notes.
+- **Strippers.** Production also removes apologies and some per-sender banned lines. This repo
+  adds an explicit never-empty fallback; production relies on narrow patterns.
+- **Shape retry.** Production keeps the retried draft and logs the miss; this repo also flags it.
+- **JSON extractor.** Production uses it for many model calls (journey classification,
+  follow-up staging and others); its nightly voice step parses a plain JSON list.
 
 ## Results in production
 
@@ -177,8 +195,9 @@ Run the tests with `pytest -q`.
 
 - Ask the model to return the hook as a signal key instead of free text, so the burn ledger
   records exactly what was used rather than inferring it by type.
-- Score each draft against the sender's real sends (words kept, words added) and feed only
-  repeated, consistent edits back into the voice rules.
+- Bring the production comparison of each draft against the sender's real send (words kept,
+  words added, rule fixes checked against recent sends) into this repo; see
+  [llm-draft-evaluation](https://github.com/leonardcwh2731/llm-draft-evaluation).
 - Learn the word ceiling per slot from the sender's own notes instead of one overall p90.
 
 ## Stack

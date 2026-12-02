@@ -2,27 +2,27 @@
 
 ```mermaid
 flowchart TD
-    A[Sender's sent mail<br/>Gmail API] --> B[templates.split_templates<br/>normalise, drop greeting,<br/>opening repeated 3+ times = mail-merge]
+    A[Sender's sent mail<br/>Gmail API] --> B["templates.split_templates<br/>normalise, drop<br/>greeting,<br/>opening repeated 3+<br/>times = mail-merge"]
     B -->|mail-merges| X[ignored for voice]
-    B -->|hand-written notes| C[voice.measure_voice<br/>greeting, sign-off, median / p90 words]
-    C --> D[Claude Sonnet: tone + rules<br/>parsed by llm_json.extract_json_dict]
+    B -->|hand-written notes| C["voice.measure_voice<br/>greeting, sign-off,<br/>median / p90 words"]
+    C --> D["Claude Sonnet: tone<br/>+ rules<br/>parsed by<br/>llm_json.extract_json_dict"]
     D --> V[VoiceProfile]
 
-    S[Contact signals] --> L{Burn ledger, Supabase Postgres<br/>burned for this contact?}
-    L -->|burned| W[withheld: never reaches the prompt]
+    S[Contact signals] --> L{"Burn ledger,<br/>Supabase Postgres<br/>burned for this<br/>contact?"}
+    L -->|burned| W["withheld: never<br/>reaches the prompt"]
     L -->|usable| P
 
-    R[shape.assign_slots<br/>rotation + allowed slots] --> P[Prompt]
+    R["shape.assign_slots<br/>rotation + allowed<br/>slots"] --> P[Prompt]
     V --> P
     P --> G[Claude Sonnet draft<br/>Anthropic API]
-    G --> J[llm_json: last complete object]
-    J --> K[guardrails.apply_guardrails<br/>em-dash, no-sell, meaning-to]
-    K --> Q{shape.check_shape<br/>paragraphs, sentences,<br/>words per paragraph, total ceiling}
-    Q -->|fits| O[Draft ready for preview]
+    G --> J["llm_json: last<br/>complete object"]
+    J --> K["guardrails.apply_guardrails<br/>em-dash, no-sell,<br/>meaning-to"]
+    K --> Q{"shape.check_shape<br/>paragraphs,<br/>sentences,<br/>words per paragraph,<br/>total ceiling"}
+    Q -->|fits| O["Draft ready for<br/>preview"]
     Q -->|miss, first attempt| P
-    Q -->|miss after retry| F[Kept, flagged for review]
+    Q -->|miss after retry| F["Kept, flagged for<br/>review"]
     O --> T[Real send confirmed]
-    T --> U[ledger.record_send: burn the hook<br/>Supabase Postgres]
+    T --> U["ledger.record_send:<br/>burn the hook<br/>Supabase Postgres"]
 ```
 
 ## Data flow

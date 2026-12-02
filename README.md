@@ -27,8 +27,8 @@ email twice.
 
 ```mermaid
 flowchart LR
-    A[Sent mail<br/>Gmail API] --> B[Template split<br/>opening repeated 3+ = merge]
-    B -->|hand-written| C[Voice profile<br/>measured + Claude Sonnet tone]
+    A[Sent mail<br/>Gmail API] --> B["Template split<br/>opening repeated 3+<br/>= merge"]
+    B -->|hand-written| C["Voice profile<br/>measured + Claude<br/>Sonnet tone"]
     S[Signals] --> L{Burn ledger<br/>Supabase Postgres}
     L -->|unused only| P[Prompt]
     C --> P

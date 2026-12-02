@@ -26,33 +26,38 @@ email twice.
 ## How it works
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart LR
-    A[Sent mail<br/>Gmail API] --> B["Template split<br/>opening repeated 3+<br/>= merge"]
-    B -->|hand-written| C["Voice profile<br/>measured + Claude<br/>Sonnet tone"]
-    S[Signals] --> L{Burn ledger<br/>Supabase Postgres}
-    L -->|unused only| P[Prompt]
+    A["Read sent<br/>mail<br/>(Gmail)"] --> B["Set aside<br/>mail-merges"]
+    B -->|"hand-written"| C["Learn the<br/>voice<br/>(Claude)"]
+    S["Contact's<br/>signals"] --> L{"Used on this<br/>contact<br/>before?"}
+    L -->|"no"| P["Write the<br/>instructions"]
     C --> P
-    R[Length slot] --> P
-    P --> G[Claude Sonnet<br/>Anthropic API] --> J[Parse JSON<br/>last object wins]
-    J --> K[Guardrail strippers]
-    K --> Q{Shape check}
-    Q -->|miss| P
-    Q -->|fits / flagged| O[Draft]
-    O -->|real send| L
+    R["Pick a<br/>length"] --> P
+    P --> G["Draft the<br/>email<br/>(Claude)"]
+    G --> K["Remove<br/>banned<br/>phrases"]
+    K --> Q{"Right length<br/>and shape?"}
+    Q -->|"no, retry<br/>once"| P
+    Q -->|"yes, or<br/>flagged"| O["Draft ready"]
+    O -->|"after a<br/>real send"| M["Mark the<br/>signal used<br/>(Supabase)"]
+    M -.-> L
 ```
 
-1. **Template split.** Sent-mail samples come from the Gmail API (read-only). Normalise each body, drop the greeting, take the first eight words. An
-   opening seen 3+ times is a mail-merge and is left out of voice learning.
-2. **Voice profile.** Code measures the hand-written notes; Claude Sonnet names the tone and
-   writes a few rules. The reply is parsed with a
-   decode-based extractor that takes the last complete JSON object.
-3. **Draft.** Claude Sonnet drafts each email. Each contact gets a length slot and only its
-   unburned signals (from the Supabase Postgres ledger) as possible hooks.
-4. **Guardrails.** Strippers delete or unwrap banned phrases. They never paraphrase, are
-   idempotent, and never return an empty draft.
-5. **Shape check.** Paragraphs, sentences, words per paragraph and a total ceiling. One retry
-   with the violations listed; a second miss is kept and flagged.
-6. **Send.** Only a confirmed send writes the burn ledger. Previews burn nothing.
+1. **Set aside mail-merges.** Samples of the sender's sent mail come from Gmail (read-only).
+   For each email the greeting is dropped and the first eight words are compared. An opening
+   seen 3+ times is a mail-merge and is left out of voice learning.
+2. **Learn the voice.** Code measures the hand-written notes (greeting, sign-off,
+   typical length); Claude names the tone and writes a few rules. If Claude's reply holds more
+   than one answer, the last complete one is used.
+3. **Write the instructions.** Each contact gets a length and only the signals never used on
+   them before (tracked in Supabase) as possible hooks.
+4. **Draft the email.** Claude writes each email from those instructions.
+5. **Remove banned phrases.** Banned phrases are deleted or unwrapped. Nothing is reworded,
+   running it twice changes nothing, and a draft is never left empty.
+6. **Right length and shape?** Paragraphs, sentences, words per paragraph and a total word
+   ceiling are checked. One retry with the problems listed; a second miss is kept and flagged.
+7. **Mark the signal used.** Only a confirmed send marks the hook as used. Previews mark
+   nothing.
 
 More detail: [docs/architecture.md](docs/architecture.md).
 

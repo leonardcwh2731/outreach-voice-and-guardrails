@@ -1,4 +1,4 @@
-"""LLM interface plus a deterministic mock adapter and an optional Anthropic adapter.
+"""LLM interface and the deterministic mock adapter (Claude Sonnet lives in adapters/).
 
 The pipeline only depends on :class:`LLMClient`. The mock reads structured fields out of the
 prompt and writes a plausible draft, so the demo and tests run with no keys. It can be told to
@@ -137,28 +137,10 @@ class MockLLM:
                            "hook": hook_type})
 
 
-class AnthropicLLM:
-    """Real adapter. Reads ``ANTHROPIC_API_KEY`` and optional ``ANTHROPIC_MODEL`` from env."""
-
-    def __init__(self, model: Optional[str] = None) -> None:
-        import anthropic  # imported lazily so the package has no hard dependency
-
-        self._client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
-        self._model = model or os.environ.get("ANTHROPIC_MODEL") or "claude-sonnet-4-6"
-
-    def complete(self, prompt: str, system: str = "") -> str:
-        """Send one user message and return the text of the reply."""
-        msg = self._client.messages.create(
-            model=self._model,
-            max_tokens=800,
-            system=system or "You write short, personal emails.",
-            messages=[{"role": "user", "content": prompt}],
-        )
-        return "".join(getattr(b, "text", "") for b in msg.content)
-
-
 def default_client() -> LLMClient:
-    """Anthropic adapter when a key is set, otherwise the mock."""
+    """Claude Sonnet when ``ANTHROPIC_API_KEY`` is set, otherwise the mock."""
     if os.environ.get("ANTHROPIC_API_KEY"):
-        return AnthropicLLM()
+        from .adapters.anthropic_claude import ClaudeSonnetLLM
+
+        return ClaudeSonnetLLM()
     return MockLLM()

@@ -1,4 +1,6 @@
-"""End-to-end demo on synthetic fixtures. No API keys needed (uses the mock LLM).
+"""End-to-end demo on synthetic fixtures. No API keys needed.
+
+Mocks stand in for Claude Sonnet, the Gmail API and the Supabase ledger.
 
 Run:  python examples/run_demo.py
 """
@@ -14,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
+from outreach_voice.adapters.fixtures import FixtureSentMail  # noqa: E402
 from outreach_voice.drafting import DraftPipeline  # noqa: E402
 from outreach_voice.llm import MockLLM  # noqa: E402
 from outreach_voice.llm_json import extract_json_dict  # noqa: E402
@@ -39,7 +42,8 @@ def main() -> None:
     contacts = json.loads((DATA / "contacts.json").read_text())
     quirks = json.loads((DATA / "mock_quirks.json").read_text())
     sender = mail["sender"]
-    sends = mail["sends"]
+    # Production reads these with the Gmail API (adapters/gmail.py); the demo uses fixtures.
+    sends = FixtureSentMail(DATA / "sent_mail.json").sent_messages(limit=1000)
 
     rule("1. Split hand-written notes from mail-merges")
     split = split_templates(sends)
@@ -81,7 +85,7 @@ def main() -> None:
     rule("4. Draft a batch: slots, guardrails, shape check, one retry")
     print(f"total word ceiling for this sender: {voice.suggested_word_ceiling} (their p90)")
     ceiling = voice.suggested_word_ceiling  # sender's own p90, example policy
-    ledger = SignalBurnLedger()
+    ledger = SignalBurnLedger()  # SQLite here; Supabase Postgres in production
     pipe = DraftPipeline(llm, ledger, sender["id"], sender["first_name"], voice=voice,
                          max_total_words=ceiling)
     results = pipe.draft_batch(contacts, rotation=2)

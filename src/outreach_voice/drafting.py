@@ -22,7 +22,7 @@ from .guardrails import apply_guardrails
 from .llm import LLMClient
 from .llm_json import extract_json_dict
 from .shape import SLOT_GUIDANCE, assign_slots, check_shape, slot_of_draft
-from .signals import SignalBurnLedger, drop_burned, signals_used_by_draft
+from .signals import BurnLedger, drop_burned, signals_used_by_draft
 from .voice import VoiceProfile
 
 # example prompt, simplified
@@ -106,7 +106,7 @@ class DraftPipeline:
     def __init__(
         self,
         llm: LLMClient,
-        ledger: SignalBurnLedger,
+        ledger: BurnLedger,
         sender_id: str,
         sender_first_name: str,
         voice: Optional[VoiceProfile] = None,

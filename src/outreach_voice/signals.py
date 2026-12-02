@@ -23,6 +23,11 @@ import sqlite3
 from datetime import datetime, timezone
 from typing import Dict, Iterable, List, Optional, Set
 
+try:
+    from typing import Protocol
+except ImportError:  # pragma: no cover
+    from typing_extensions import Protocol  # type: ignore
+
 
 def hook_key(signal: dict) -> str:
     """Stable identity for one signal: ``type|date|first 60 chars of summary``.
@@ -65,6 +70,19 @@ def signals_used_by_draft(signals: Iterable[dict], hook_text: str) -> List[dict]
         for s in signals
         if isinstance(s, dict) and s.get("type") and str(s["type"]).lower() in blob
     ]
+
+
+class BurnLedger(Protocol):
+    """What the draft pipeline needs from a ledger (SQLite here, Supabase in production)."""
+
+    def burned_keys(self, sender: str, contact_ids: Iterable[str]) -> Dict[str, Set[str]]:
+        """Burned hook keys per contact; must fail open."""
+        ...
+
+    def record_send(self, sender: str, contact_id: str, signals: Iterable[dict],
+                    surface: str = "digest", when: Optional[datetime] = None) -> int:
+        """Burn signals after a confirmed send."""
+        ...
 
 
 class SignalBurnLedger:

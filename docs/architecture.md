@@ -1,7 +1,7 @@
 # Architecture
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Read sent<br/>mail<br/>(Gmail)"] --> B{"Opening used<br/>3+ times?"}
     B -->|"yes"| X["Mail-merge,<br/>ignored"]

@@ -26,7 +26,7 @@ email twice.
 ## How it works
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     A["Read sent<br/>mail<br/>(Gmail)"] --> B["Set aside<br/>mail-merges"]
     B -->|"hand-written"| C["Learn the<br/>voice<br/>(Claude)"]

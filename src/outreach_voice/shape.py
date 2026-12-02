@@ -163,11 +163,10 @@ def assign_slots(
 ) -> List[str]:
     """Assign one slot per draft in a batch, rotating so the batch varies in length.
 
+    With ``allowed`` set, the batch cycles through the allowed slots only (still in short to
+    long order), so a restricted sender keeps varied lengths.
     ``rotation`` is a stable offset (for example the day number), so a preview and the real
     send of the same batch get the same slots.
     """
-    out = []
-    for i in range(max(0, count)):
-        slot = LENGTH_SLOTS[(rotation + i) % len(LENGTH_SLOTS)]
-        out.append(restrict_slot(slot, rotation + i, allowed))
-    return out
+    cycle = [s for s in LENGTH_SLOTS if not allowed or s in allowed] or list(LENGTH_SLOTS)
+    return [cycle[(rotation + i) % len(cycle)] for i in range(max(0, count))]

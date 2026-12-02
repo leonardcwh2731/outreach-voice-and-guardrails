@@ -107,8 +107,8 @@ class MockLLM:
         anchor = f"Been a while since {history}."
         if "meaning_to" in quirks:
             anchor = f"It has been a while since {history}, and I've been meaning to reconnect."
-        news = f"Saw that {hook_text[:1].lower() + hook_text[1:]}" if hook_text else ""
-        news = news.rstrip(".") + "." if news else "Hope the year has been good to you."
+        news = f"Saw this come up: {hook_text.rstrip('.')}." if hook_text else ""
+        news = news or "Hope the year has been good to you."
         if "em_dash" in quirks:
             news = news.rstrip(".") + " — great to see."
         ask = "Worth a quick call to catch up?"
@@ -124,7 +124,9 @@ class MockLLM:
         }.get(slot, [anchor, news, ask])
         if "overlong" in quirks:
             paras = [p + " " + ("It was one of the projects I still point people to when "
-                                "they ask what a good collaboration looks like.") for p in paras]
+                                "they ask what a good collaboration looks like, and the team "
+                                "still talks about how smoothly the whole thing came "
+                                "together.") for p in paras]
 
         body = f"Hi {name}!\n\n" + "\n\n".join(paras) + f" Talk soon! - {sender}"
         return json.dumps({"subject": f"Catching up, {name}", "body": body,
